@@ -176,6 +176,8 @@ CMD cd /face_recognition/examples && \
 大家如果希望将自己应用打包到Docker镜像中，可以添加修改Dockerfile，我就不多说了。
 
 最后来晒一下我的树莓派3配置，除了Camera之外还加装了一个液晶显示屏，通过GPIO驱动，可以方便地通过编程来显示CPU/Memory/温度等各种信息。
-![PIC](https://yqfile.alicdn.com/9aafa742147e2d88f2a5756027087bb0c02c1ba1.jpeg)
+
+[图片](https://yqfile.alicdn.com/9aafa742147e2d88f2a5756027087bb0c02c1ba1.jpeg)
+
 总结
 容器技术已经越来越多运用于IoT、边缘计算等场景，利用容器可以极大地简化智能设备的应用生命周期管理。今天我们演示了一个运行在树莓派上的人脸识别应用。本文实例代码可以从 https://github.com/denverdino/face_recognition_pi 获取。
